@@ -1,6 +1,6 @@
 <p align="center"> <img src="readme-mariana/assets/banner.svg" width="100%" alt="Mariana Duque · Administración de Sistemas Informáticos · Universidad Nacional de Colombia, Manizales" /> </p> <p align="center"> <a href="https://www.linkedin.com/in/mariana-duque-giraldo-71aa362bb"><img src="https://img.shields.io/badge/LinkedIn-CDE4FF?style=flat-square&logo=linkedin&logoColor=4A4458&labelColor=CDE4FF" alt="LinkedIn" /></a> <a href="mailto:mduquegi@unal.edu.co"><img src="https://img.shields.io/badge/mduquegi@unal.edu.co-FFCFE0?style=flat-square&logo=gmail&logoColor=4A4458&labelColor=FFCFE0" alt="Correo" /></a> <a href="https://www.instagram.com/mdg.lol"><img src="https://img.shields.io/badge/Instagram-FFE9A8?style=flat-square&logo=instagram&logoColor=4A4458&labelColor=FFE9A8" alt="Instagram" /></a> </p> <br/>
 
-Soy Mariana, estudiante de octavo semestre de Administración de Sistemas Informáticos en la Universidad Nacional de Colombia, sede Manizales.
+Soy Mariana, estudiante de noveno semestre de Administración de Sistemas Informáticos en la Universidad Nacional de Colombia, sede Manizales.
 
 Antes de escribir código enseñé inglés y español, y eso me dejó una costumbre: si no lo puedo explicar con claridad, todavía no lo entiendo del todo. Hoy aplico esa idea al software. Me interesan el desarrollo web y la inteligencia artificial, y disfruto convertir un problema confuso en algo ordenado que otra persona pueda usar sin pensarlo dos veces.
 
